@@ -86,6 +86,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'about_section':
       get_template_part('template-parts/flex/layout', 'about-section'); break;
+
+    case 'header_homepage':
+      get_template_part('template-parts/flex/layout', 'header-homepage'); break;
   }
 
   if (function_exists('section_close')) {
