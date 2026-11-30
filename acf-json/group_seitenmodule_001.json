@@ -2312,6 +2312,117 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_kp_dates": {
+                    "key": "layout_kp_dates",
+                    "name": "kp_dates",
+                    "label": "KPdates",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_kp_dates_columns",
+                            "label": "Wochentag-Spalten",
+                            "name": "columns",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Spalte hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_kp_dates_entries",
+                                    "label": "Termine",
+                                    "name": "entries",
+                                    "aria-label": "",
+                                    "type": "repeater",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "layout": "table",
+                                    "min": 0,
+                                    "max": 0,
+                                    "rows_per_page": 20,
+                                    "button_label": "Termin hinzufügen",
+                                    "collapsed": "field_kp_dates_date",
+                                    "sub_fields": [
+                                        {
+                                            "key": "field_kp_dates_date",
+                                            "label": "Datum",
+                                            "name": "date",
+                                            "aria-label": "",
+                                            "type": "text",
+                                            "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "60",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "default_value": "",
+                                            "maxlength": "",
+                                            "placeholder": "MO 12.10.2026",
+                                            "prepend": "",
+                                            "append": "",
+                                            "parent_repeater": "field_kp_dates_entries"
+                                        },
+                                        {
+                                            "key": "field_kp_dates_time",
+                                            "label": "Uhrzeit",
+                                            "name": "time",
+                                            "aria-label": "",
+                                            "type": "text",
+                                            "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "40",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "default_value": "",
+                                            "maxlength": "",
+                                            "placeholder": "19–21 Uhr",
+                                            "prepend": "",
+                                            "append": "",
+                                            "parent_repeater": "field_kp_dates_entries"
+                                        }
+                                    ],
+                                    "acfe_repeater_stylised_button": 0,
+                                    "parent_repeater": "field_kp_dates_columns"
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Content"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -2353,5 +2464,5 @@
             "json"
         ]
     },
-    "modified": 1796079042
+    "modified": 1796079941
 }

@@ -435,6 +435,71 @@
   text-transform: uppercase;
 }
 
+/*** Kursplan Dates ***/
+
+.kp_dates {
+  background-color: #000;
+  color: var(--theme-color-accent);
+}
+
+.kp-dates__grid {
+  display: grid;
+  gap: 1.75rem clamp(1rem, 5.5vw, 5rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: 67rem;
+}
+
+.kp-dates__column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  min-width: 0;
+}
+
+.kp-dates__pill {
+  align-items: center;
+  background-color: var(--theme-color-secondary);
+  border-radius: 2.5rem;
+  color: var(--theme-color-accent);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 5.5rem;
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+
+.kp-dates__column:nth-child(even) .kp-dates__pill {
+  background-color: var(--theme-color-primary);
+}
+
+.kp-dates__date,
+.kp-dates__time {
+  font-family: var(--theme-font-body);
+  font-size: 1rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.kp-dates__date {
+  font-weight: 700;
+}
+
+@media (max-width: 991.98px) {
+  .kp-dates__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 42rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .kp-dates__grid {
+    grid-template-columns: 1fr;
+    max-width: 22rem;
+  }
+}
+
 .header_homepage {
   background: #1f2020;
   overflow: hidden;
