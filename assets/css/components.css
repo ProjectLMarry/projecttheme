@@ -308,6 +308,94 @@
   }
 }
 
+/*** Kursplan Sports ***/
+
+.kp_sports {
+  background-color: #000;
+  color: var(--theme-color-accent);
+}
+
+.kp-sports__grid {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 6vw, 5.5rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: 74rem;
+}
+
+.kp-sports__card {
+  background-color: var(--theme-color-secondary);
+  border-radius: 1.5rem 1.5rem 0 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.kp-sports__card:nth-child(even) {
+  background-color: var(--theme-color-primary);
+}
+
+.kp-sports__content {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 11.625rem;
+  padding: 2.5rem 0.75rem 1.5rem;
+  text-align: center;
+}
+
+.kp-sports__title {
+  color: var(--theme-color-accent);
+  font-family: var(--theme-font-body2);
+  font-size: clamp(1.2rem, 1.8vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+}
+
+.kp-sports__date {
+  font-family: var(--theme-font-body);
+  font-size: 0.9rem;
+  line-height: 1.2;
+  margin: 0 0 2rem;
+}
+
+.kp-sports__level {
+  font-family: var(--theme-font-body);
+  font-size: 1rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.kp-sports__image,
+.kp-sports__image-placeholder {
+  aspect-ratio: 1.18 / 1;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.kp-sports__image-placeholder {
+  background-color: var(--theme-color-accent-2);
+}
+
+@media (max-width: 991.98px) {
+  .kp-sports__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 42rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .kp-sports__grid {
+    grid-template-columns: 1fr;
+    max-width: 20rem;
+  }
+}
+
 .header_homepage {
   background: #1f2020;
   overflow: hidden;
