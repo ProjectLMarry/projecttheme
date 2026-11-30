@@ -2313,6 +2313,46 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_an_header": {
+                    "key": "layout_an_header",
+                    "name": "an_header",
+                    "label": "ANheader",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_an_header_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 2,
+                            "default_value": "MATRIX\nANMELDUNGEN",
+                            "new_lines": "",
+                            "maxlength": "",
+                            "placeholder": "MATRIX\nANMELDUNGEN"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Header"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_kp_dates": {
                     "key": "layout_kp_dates",
                     "name": "kp_dates",
@@ -2667,5 +2707,5 @@
             "json"
         ]
     },
-    "modified": 1796081507
+    "modified": 1796082391
 }
