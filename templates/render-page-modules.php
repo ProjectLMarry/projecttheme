@@ -107,6 +107,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'kp_dates':
       get_template_part('template-parts/flex/layout', 'kp-dates'); break;
+
+    case 'kp_breaker':
+      get_template_part('template-parts/flex/layout', 'kp-breaker'); break;
   }
 
   if (function_exists('section_close')) {

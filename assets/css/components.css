@@ -500,6 +500,48 @@
   }
 }
 
+/*** Kursplan Breaker ***/
+
+.kp_breaker {
+  background-color: #000;
+  color: var(--theme-color-primary);
+  min-height: 5.375rem;
+  padding: 0 !important;
+}
+
+.kp_breaker > .container-lg {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 5.375rem;
+  padding-bottom: 2rem;
+}
+
+.kp-breaker {
+  text-align: center;
+  width: 100%;
+}
+
+.kp-breaker__label {
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body2);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.kp-breaker__label:hover {
+  text-decoration: underline;
+}
+
+.kp-breaker__line {
+  border-top: 1px solid var(--theme-color-primary);
+  display: block;
+  margin: 1.25rem auto 0;
+  width: 90%;
+}
+
 .header_homepage {
   background: #1f2020;
   overflow: hidden;
