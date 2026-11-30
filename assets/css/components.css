@@ -118,6 +118,114 @@
 
 /*** Header Homepage ***/
 
+/*** Homepage Event Cards ***/
+
+.hp_event_card {
+  background-color: #000;
+  color: var(--theme-color-accent);
+}
+
+.hp-event-cards {
+  display: grid;
+  gap: clamp(1rem, 5vw, 4.5rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: 79rem;
+}
+
+.hp-event-card {
+  background-color: var(--theme-color-secondary);
+  border: 1px solid var(--theme-color-secondary);
+  color: var(--theme-color-accent);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.hp-event-card__image {
+  aspect-ratio: 1.4 / 1;
+  background-color: var(--theme-color-primary);
+  overflow: hidden;
+}
+
+.hp-event-card__image-content {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.hp-event-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 12rem;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.hp-event-card__category {
+  font-family: var(--theme-font-body2);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 0.25rem;
+  text-transform: uppercase;
+}
+
+.hp-event-card__title {
+  font-family: var(--theme-font-body2);
+  font-size: clamp(1.1rem, 1.5vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 0 0 0.35rem;
+  text-transform: uppercase;
+}
+
+.hp-event-card__date {
+  font-family: var(--theme-font-body2);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.hp-event-card__details {
+  display: flex;
+  font-family: var(--theme-font-body2);
+  font-size: 0.75rem;
+  justify-content: space-between;
+  line-height: 1.2;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.hp-event-card__content--teaser {
+  align-items: center;
+  justify-content: center;
+}
+
+.hp-event-card__title--teaser {
+  font-family: var(--theme-font-body2);
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin: 0;
+  text-transform: none;
+}
+
+@media (max-width: 991.98px) {
+  .hp-event-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 40rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hp-event-cards {
+    grid-template-columns: 1fr;
+    max-width: 20rem;
+  }
+}
+
 .header_homepage {
   background: #1f2020;
   overflow: hidden;

@@ -92,6 +92,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'trenn_linie':
       get_template_part('template-parts/flex/layout', 'trenn-linie'); break;
+
+    case 'hp_event_card':
+      get_template_part('template-parts/flex/layout', 'hp-event-card'); break;
   }
 
   if (function_exists('section_close')) {

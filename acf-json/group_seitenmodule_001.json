@@ -1848,6 +1848,183 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_hp_event_card": {
+                    "key": "layout_hp_event_card",
+                    "name": "hp_event_card",
+                    "label": "HPEvent Card",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_hp_event_cards",
+                            "label": "Event Cards",
+                            "name": "cards",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Event hinzufügen",
+                            "collapsed": "field_hp_event_title",
+                            "sub_fields": [
+                                {
+                                    "key": "field_hp_event_image",
+                                    "label": "Bild",
+                                    "name": "image",
+                                    "aria-label": "",
+                                    "type": "image",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "min_width": 0,
+                                    "min_height": 0,
+                                    "min_size": 0,
+                                    "max_width": 0,
+                                    "max_height": 0,
+                                    "max_size": 0,
+                                    "mime_types": "",
+                                    "uploader": "",
+                                    "acfe_thumbnail": 0,
+                                    "parent_repeater": "field_hp_event_cards"
+                                },
+                                {
+                                    "key": "field_hp_event_category",
+                                    "label": "Kategorie",
+                                    "name": "category",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "Gollar Class",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_hp_event_cards"
+                                },
+                                {
+                                    "key": "field_hp_event_title",
+                                    "label": "Titel",
+                                    "name": "title",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "Commercial",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_hp_event_cards"
+                                },
+                                {
+                                    "key": "field_hp_event_date_time",
+                                    "label": "Datum und Uhrzeit",
+                                    "name": "date_time",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "SA 03.10.2026 | 18-19:30",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_hp_event_cards"
+                                },
+                                {
+                                    "key": "field_hp_event_level",
+                                    "label": "Level",
+                                    "name": "level",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "Open Level",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_hp_event_cards"
+                                },
+                                {
+                                    "key": "field_hp_event_price",
+                                    "label": "Preis",
+                                    "name": "price",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "20€",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_hp_event_cards"
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Content"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -1889,5 +2066,5 @@
             "json"
         ]
     },
-    "modified": 1796071330
+    "modified": 1796075534
 }
