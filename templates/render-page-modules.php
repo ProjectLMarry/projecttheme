@@ -110,6 +110,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'kp_breaker':
       get_template_part('template-parts/flex/layout', 'kp-breaker'); break;
+
+    case 'kp_xtra':
+      get_template_part('template-parts/flex/layout', 'kp-xtra'); break;
   }
 
   if (function_exists('section_close')) {

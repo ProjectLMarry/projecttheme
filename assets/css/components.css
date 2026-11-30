@@ -542,6 +542,98 @@
   width: 90%;
 }
 
+/*** Kursplan Extra Class ***/
+
+.kp_xtra {
+  background-color: #000;
+  color: var(--theme-color-accent);
+}
+
+.kp-xtra__inner {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.kp-xtra__card {
+  background-color: var(--theme-color-secondary);
+  border-radius: 1.5rem 1.5rem 0 0;
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  overflow: hidden;
+  width: 14.25rem;
+}
+
+.kp-xtra__content {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 11.625rem;
+  padding: 1.25rem 0.75rem 1rem;
+  text-align: center;
+}
+
+.kp-xtra__category,
+.kp-xtra__title {
+  color: var(--theme-color-accent);
+  font-family: var(--theme-font-body2);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.kp-xtra__title {
+  margin-top: 0.6rem;
+}
+
+.kp-xtra__description {
+  font-family: var(--theme-font-body);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  margin: 0.25rem 0 0;
+}
+
+.kp-xtra__level {
+  font-family: var(--theme-font-body2);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 2rem 0 0;
+}
+
+.kp-xtra__image,
+.kp-xtra__image-placeholder {
+  aspect-ratio: 1.14 / 1;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.kp-xtra__image-placeholder {
+  background-color: var(--theme-color-primary);
+}
+
+.kp-xtra__frequency {
+  align-items: center;
+  background-color: var(--theme-color-secondary);
+  border-radius: 999px;
+  color: var(--theme-color-accent);
+  display: flex;
+  font-family: var(--theme-font-body2);
+  font-size: 1rem;
+  font-weight: 700;
+  justify-content: center;
+  margin: 0;
+  min-height: 7rem;
+  padding: 1rem;
+  text-align: center;
+  width: 16.5rem;
+}
+
 .header_homepage {
   background: #1f2020;
   overflow: hidden;
