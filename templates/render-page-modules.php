@@ -89,6 +89,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'header_homepage':
       get_template_part('template-parts/flex/layout', 'header-homepage'); break;
+
+    case 'trenn_linie':
+      get_template_part('template-parts/flex/layout', 'trenn-linie'); break;
   }
 
   if (function_exists('section_close')) {

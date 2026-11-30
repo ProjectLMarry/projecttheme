@@ -306,3 +306,48 @@
     min-height: 22rem;
   }
 }
+
+/*** Trenn linie ***/
+
+.trenn_linie {
+  background: #1f2020;
+  min-height: 8rem;
+  padding: 0;
+}
+
+.trenn-linie {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 8rem;
+  width: 100%;
+}
+
+.trenn-linie__title {
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body2);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1;
+  margin: 0 0 1.25rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.trenn-linie__line {
+  background: var(--theme-color-primary);
+  height: 2px;
+  width: min(52%, 38rem);
+}
+
+@media (max-width: 767px) {
+  .trenn_linie,
+  .trenn-linie {
+    min-height: 6rem;
+  }
+
+  .trenn-linie__line {
+    width: 72%;
+  }
+}

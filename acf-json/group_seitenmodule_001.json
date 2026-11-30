@@ -1808,6 +1808,46 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_trenn_linie": {
+                    "key": "layout_trenn_linie",
+                    "name": "trenn_linie",
+                    "label": "Trenn linie Event",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_trenn_linie_title",
+                            "label": "Text",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Event",
+                            "maxlength": "",
+                            "placeholder": "Event",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Content"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -1849,5 +1889,5 @@
             "json"
         ]
     },
-    "modified": 1795520816
+    "modified": 1796071330
 }
