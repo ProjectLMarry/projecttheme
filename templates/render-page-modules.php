@@ -95,6 +95,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'hp_event_card':
       get_template_part('template-parts/flex/layout', 'hp-event-card'); break;
+
+    case 'hp_footer':
+      get_template_part('template-parts/flex/layout', 'hp-footer'); break;
   }
 
   if (function_exists('section_close')) {
