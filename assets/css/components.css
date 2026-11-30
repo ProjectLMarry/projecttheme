@@ -396,6 +396,45 @@
   }
 }
 
+/*** Kursplan Header ***/
+
+.kursplan_header {
+  background-color: var(--theme-color-primary);
+  color: var(--theme-color-secondary);
+  min-height: 15.375rem;
+  padding-bottom: 2rem !important;
+  padding-top: 2rem !important;
+  text-align: center;
+}
+
+.kursplan_header > .container-lg {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 11.375rem;
+}
+
+.kursplan-header__title {
+  color: var(--theme-color-secondary);
+  font-family: var(--theme-font-family-header);
+  font-size: clamp(2.5rem, 5.2vw, 4.5rem);
+  line-height: 0.95;
+  margin: 0;
+  text-transform: uppercase;
+  white-space: pre-line;
+}
+
+.kursplan-header__period {
+  color: var(--theme-color-accent-2);
+  font-family: var(--theme-font-body2);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 1.25rem 0 0;
+  text-transform: uppercase;
+}
+
 .header_homepage {
   background: #1f2020;
   overflow: hidden;

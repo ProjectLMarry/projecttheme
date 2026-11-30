@@ -101,6 +101,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'kp_sports':
       get_template_part('template-parts/flex/layout', 'kp-sports'); break;
+
+    case 'kursplan_header':
+      get_template_part('template-parts/flex/layout', 'kursplan-header'); break;
   }
 
   if (function_exists('section_close')) {

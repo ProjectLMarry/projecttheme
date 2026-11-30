@@ -2252,6 +2252,66 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_kursplan_header": {
+                    "key": "layout_kursplan_header",
+                    "name": "kursplan_header",
+                    "label": "KursPlanHeader",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_kursplan_header_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 2,
+                            "default_value": "MATRIX\nKURSPLAN",
+                            "new_lines": "",
+                            "maxlength": "",
+                            "placeholder": "MATRIX\nKURSPLAN"
+                        },
+                        {
+                            "key": "field_kursplan_header_period",
+                            "label": "Monat und Jahr",
+                            "name": "period",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "OKTOBER 2026",
+                            "maxlength": "",
+                            "placeholder": "OKTOBER 2026",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Header"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -2293,5 +2353,5 @@
             "json"
         ]
     },
-    "modified": 1796077695
+    "modified": 1796079042
 }
