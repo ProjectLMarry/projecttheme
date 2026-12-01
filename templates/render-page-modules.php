@@ -126,6 +126,9 @@ while (have_rows('page_modules')) : the_row();
     case 'kon_map':
       get_template_part('template-parts/flex/layout', 'kon-map'); break;
 
+    case 'kon_info':
+      get_template_part('template-parts/flex/layout', 'kon-info'); break;
+
     case 'kp_dates':
       get_template_part('template-parts/flex/layout', 'kp-dates'); break;
 
