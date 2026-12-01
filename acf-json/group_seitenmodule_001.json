@@ -1686,33 +1686,6 @@
                     "display": "block",
                     "sub_fields": [
                         {
-                            "key": "field_header_homepage_logo",
-                            "label": "Logo",
-                            "name": "logo",
-                            "aria-label": "",
-                            "type": "image",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "return_format": "id",
-                            "preview_size": "medium",
-                            "library": "all",
-                            "min_width": 0,
-                            "min_height": 0,
-                            "min_size": 0,
-                            "max_width": 0,
-                            "max_height": 0,
-                            "max_size": 0,
-                            "mime_types": "",
-                            "uploader": "",
-                            "acfe_thumbnail": 0
-                        },
-                        {
                             "key": "field_header_homepage_background",
                             "label": "Hintergrundbild",
                             "name": "background_image",
@@ -1778,22 +1751,6 @@
                             "placeholder": "",
                             "prepend": "",
                             "append": ""
-                        },
-                        {
-                            "key": "field_header_homepage_instagram",
-                            "label": "Instagram",
-                            "name": "instagram_url",
-                            "aria-label": "",
-                            "type": "link",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "return_format": "array"
                         }
                     ],
                     "min": "",
@@ -3638,5 +3595,5 @@
             "json"
         ]
     },
-    "modified": 1796124498
+    "modified": 1796129685
 }
