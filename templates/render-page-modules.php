@@ -114,6 +114,9 @@ while (have_rows('page_modules')) : the_row();
     case 'an_infos':
       get_template_part('template-parts/flex/layout', 'an-infos'); break;
 
+    case 'bu_header':
+      get_template_part('template-parts/flex/layout', 'bu-header'); break;
+
     case 'kp_dates':
       get_template_part('template-parts/flex/layout', 'kp-dates'); break;
 

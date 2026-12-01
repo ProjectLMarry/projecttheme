@@ -1052,3 +1052,59 @@
     text-align: left;
   }
 }
+
+/*** BU Header ***/
+
+.bu_header {
+  background-color: #000;
+  padding-bottom: 0 !important;
+  padding-top: 0 !important;
+}
+
+.bu_header > .container-lg {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.bu-header__hero {
+  align-items: center;
+  aspect-ratio: 16 / 9;
+  background-color: #1f2020;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  min-height: 25rem;
+  position: relative;
+  width: 100%;
+}
+
+.bu-header__title {
+  background-color: #000;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-family-header);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: pre-line;
+  width: min(62%, 54rem);
+}
+
+@media (max-width: 767.98px) {
+  .bu-header__hero {
+    aspect-ratio: 4 / 3;
+    min-height: 18rem;
+  }
+
+  .bu-header__title {
+    font-size: clamp(2rem, 8vw, 3.25rem);
+    padding: 1.25rem 1rem;
+    width: 82%;
+  }
+}
