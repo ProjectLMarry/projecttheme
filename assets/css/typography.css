@@ -25,10 +25,18 @@
 
 
 @font-face {
-  font-family: 'StalinistOne';
+  font-family: 'Stalinist One';
   font-style: normal;
   font-weight: 400;
   src: url('../Fonts/StalinistOne-Regular.ttf') format('truetype'); /*Matrix big header*/
+}
+
+@font-face {
+  font-family: 'BBH Hegarty';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../Fonts/BBHHegarty-Regular.ttf') format('truetype');
 }
 
 
@@ -76,6 +84,14 @@ body {
   font-size: 1rem;
   line-height: 1.5;
   color: var(--theme-color-primary);
+}
+
+#site-navigation .main-menu li a {
+  font-family: 'Antonio', Arial, sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
 }
 
 h1 {

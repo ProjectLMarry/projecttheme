@@ -770,17 +770,21 @@
 
 .header-homepage__kicker {
   color: var(--theme-color-secondary);
-  font-family: var(--theme-font-body2);
-  font-size: clamp(1.25rem, 3vw, 2.25rem);
-  font-weight: 500;
+  font-family: 'BBH Hegarty', Arial, sans-serif;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
   text-shadow: 0 1px 0 rgba(255, 255, 255, 0.2);
 }
 
 .header-homepage__name {
   color: var(--theme-color-secondary);
-  font-family: var(--theme-font-family-headerComp);
-  font-size: clamp(3.25rem, 8vw, 6.5rem);
-  font-weight: 500;
+  font-family: var(--theme-font-family-header);
+  font-size: 128px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
   letter-spacing: 0.02em;
   text-shadow:
     0.035em 0.035em 0 var(--theme-color-primary),
@@ -823,6 +827,14 @@
 
   .header-homepage__hero {
     min-height: 22rem;
+  }
+
+  .header-homepage__kicker {
+    font-size: clamp(2rem, 8vw, 4rem);
+  }
+
+  .header-homepage__name {
+    font-size: clamp(3.5rem, 16vw, 8rem);
   }
 }
 

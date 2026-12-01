@@ -17,7 +17,7 @@
 
     </div><!-- .site-branding -->
 
-    <nav id="site-navigation" class="main-navigation">
+    <nav id="site-navigation" class="main-navigation site-header__navigation">
         <button
           class="menu-toggle"
           type="button"
