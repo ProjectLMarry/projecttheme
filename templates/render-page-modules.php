@@ -108,6 +108,9 @@ while (have_rows('page_modules')) : the_row();
     case 'an_header':
       get_template_part('template-parts/flex/layout', 'an-header'); break;
 
+    case 'an_video':
+      get_template_part('template-parts/flex/layout', 'an-video'); break;
+
     case 'kp_dates':
       get_template_part('template-parts/flex/layout', 'kp-dates'); break;
 
