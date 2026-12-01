@@ -2518,6 +2518,120 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_an_infos": {
+                    "key": "layout_an_infos",
+                    "name": "an_infos",
+                    "label": "ANinfos",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_an_infos_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Kosten",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_an_infos_competition_heading",
+                            "label": "Überschrift Competition Crew",
+                            "name": "competition_heading",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Competition Crew:",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_an_infos_competition_details",
+                            "label": "Preise Competition Crew",
+                            "name": "competition_details",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 2,
+                            "default_value": "200€ / Semester (Gesamt: 400€, Ganzjahreskurs)\n+ 50 € / einmalige Beitrittsgebühr",
+                            "new_lines": "",
+                            "maxlength": "",
+                            "placeholder": "200€ / Semester (Gesamt: 400€, Ganzjahreskurs)\n+ 50 € / einmalige Beitrittsgebühr"
+                        },
+                        {
+                            "key": "field_an_infos_classes_heading",
+                            "label": "Überschrift Normal Classes",
+                            "name": "classes_heading",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Normal Classes:",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_an_infos_classes_details",
+                            "label": "Preise Normal Classes",
+                            "name": "classes_details",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 2,
+                            "default_value": "20€ / Stunde",
+                            "new_lines": "",
+                            "maxlength": "",
+                            "placeholder": "20€ / Stunde"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Content"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_kp_dates": {
                     "key": "layout_kp_dates",
                     "name": "kp_dates",
@@ -2872,5 +2986,5 @@
             "json"
         ]
     },
-    "modified": 1796083321
+    "modified": 1796083669
 }
