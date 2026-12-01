@@ -1202,3 +1202,120 @@
     opacity: 0.55;
   }
 }
+
+/*** Team ***/
+
+.team {
+  background-color: #000;
+  color: var(--theme-color-primary);
+}
+
+.team__members {
+  margin: 0 auto;
+  max-width: 56rem;
+}
+
+.team__member {
+  align-items: center;
+  border-bottom: 1px solid var(--theme-color-primary);
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  grid-template-columns: minmax(9rem, 15rem) minmax(0, 1fr);
+  padding: 1.5rem 0;
+}
+
+.team__member:last-child {
+  border-bottom: 0;
+}
+
+.team__portrait {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  width: 100%;
+}
+
+.team__image {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.team__content {
+  min-width: 0;
+}
+
+.team__name,
+.team__role {
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body2);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.team__role {
+  margin-bottom: 0.5rem;
+  text-transform: none;
+}
+
+.team__bio {
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.team__member:nth-child(even) {
+  grid-template-columns: minmax(0, 1fr) minmax(9rem, 15rem);
+}
+
+.team__member:nth-child(even) .team__portrait {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.team__member:nth-child(even) .team__content {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: right;
+}
+
+.team__member--no-image,
+.team__member--no-image:nth-child(even) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.team__member--no-image:nth-child(even) .team__content {
+  grid-column: 1;
+  text-align: left;
+}
+
+@media (max-width: 575.98px) {
+  .team__member,
+  .team__member:nth-child(even) {
+    gap: 1rem;
+    grid-template-columns: minmax(6rem, 8rem) minmax(0, 1fr);
+  }
+
+  .team__member:nth-child(even) .team__portrait {
+    grid-column: 1;
+  }
+
+  .team__member:nth-child(even) .team__content {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .team__name,
+  .team__role {
+    font-size: 0.8rem;
+  }
+
+  .team__bio {
+    font-size: 0.75rem;
+  }
+}
