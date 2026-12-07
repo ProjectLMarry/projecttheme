@@ -36,7 +36,7 @@
           array(
             'theme_location' => 'menu-main',
             'menu_id'        => 'menu-main',
-            'menu_class'     => 'main-menu',
+            'menu_class'     => 'main-menu site-header__menu',
             'container_class' => 'main-menu-container',
           )
         );

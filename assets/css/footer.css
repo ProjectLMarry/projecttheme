@@ -2,7 +2,7 @@
  * Footer
  */
 .hp_footer {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-primary);
   min-height: 22.625rem;
 }

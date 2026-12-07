@@ -2,7 +2,7 @@
  * Header
  */
 header {
-  background-color: #1f2020;
+  background-color: var(--theme-color-body);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -47,6 +47,15 @@ header {
   display: block;
   width: min(100%, 180px);
   height: auto;
+}
+
+#site-navigation.site-header__navigation .site-header__menu li a {
+  transition: color 0.3s ease-in-out;
+}
+
+#site-navigation.site-header__navigation .site-header__menu li a:hover,
+#site-navigation.site-header__navigation .site-header__menu li a:focus-visible {
+  color: var(--theme-color-accent-2);
 }
 
 @media (min-width: 767px) {

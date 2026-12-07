@@ -82,7 +82,7 @@
 /*** About Section ***/
 
 .about_section {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-accent);
   text-align: center;
 }
@@ -121,7 +121,7 @@
 /*** Homepage Event Cards ***/
 
 .hp_event_card {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-accent);
 }
 
@@ -229,7 +229,7 @@
 /*** Kursplan Sports ***/
 
 .kp_sports {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-accent);
 }
 
@@ -359,7 +359,7 @@
 /*** Kursplan Dates ***/
 
 .kp_dates {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-accent);
 }
 
@@ -424,7 +424,7 @@
 /*** Kursplan Breaker ***/
 
 .kp_breaker {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-primary);
   min-height: 5.375rem;
   padding: 0 !important;
@@ -466,7 +466,7 @@
 /*** Kursplan Extra Class ***/
 
 .kp_xtra {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-accent);
 }
 
@@ -556,7 +556,7 @@
 }
 
 .header_homepage {
-  background: #1f2020;
+  background: var(--theme-color-body);
   overflow: hidden;
   padding: 0;
 }
@@ -631,7 +631,7 @@
 /*** Trenn linie ***/
 
 .trenn_linie {
-  background: #1f2020;
+  background: var(--theme-color-body);
   min-height: 21.4375rem;
   padding: 0;
 }
@@ -714,7 +714,7 @@
 /*** AN Video ***/
 
 .an_video {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-primary);
 }
 
@@ -785,7 +785,7 @@
 /*** AN Infos ***/
 
 .an_infos {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-primary);
 }
 
@@ -858,7 +858,7 @@
 /*** BU Header ***/
 
 .bu_header {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   padding-bottom: 0 !important;
   padding-top: 0 !important;
 }
@@ -872,7 +872,7 @@
 .bu-header__hero {
   align-items: center;
   aspect-ratio: 16 / 9;
-  background-color: #1f2020;
+  background-color: var(--theme-color-body);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -884,7 +884,7 @@
 }
 
 .bu-header__title {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-primary);
   font-family: var(--theme-font-family-header);
   font-size: clamp(2.5rem, 5vw, 4.5rem);
@@ -914,7 +914,7 @@
 /*** BU Info ***/
 
 .bu_info {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-accent);
 }
 
@@ -1008,7 +1008,7 @@
 /*** Team ***/
 
 .team {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   color: var(--theme-color-primary);
 }
 
@@ -1125,7 +1125,7 @@
 /*** KON Map ***/
 
 .kon_map {
-  background-color: #000;
+  background-color: var(--theme-color-body);
 }
 
 .kon-map {
@@ -1233,7 +1233,7 @@
 /*** KON Info ***/
 
 .kon_info {
-  background-color: #000;
+  background-color: var(--theme-color-body);
   padding-bottom: 0 !important;
   padding-top: 0 !important;
 }
