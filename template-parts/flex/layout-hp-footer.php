@@ -8,7 +8,7 @@ $imprint = $use_options ? get_field('imprint_link', 'option') : get_sub_field('i
 $instagram = is_array($instagram) ? $instagram : [];
 $imprint = is_array($imprint) ? $imprint : [];
 
-$instagram_url = $instagram['url'] ?? '';
+$instagram_url = ($instagram['url'] ?? '') ?: 'https://www.instagram.com/tsvmatrix/';
 $instagram_target = $instagram['target'] ?? '_self';
 $instagram_label = $instagram['title'] ?? __('Instagram', 'projecttheme');
 $imprint_url = $imprint['url'] ?? '';
@@ -29,27 +29,19 @@ $imprint_label = ($imprint['title'] ?? '') ?: __('Imprint', 'projecttheme');
 <?php endif; ?>
 
 <div class="hp-footer__social">
-  <?php if ($instagram_url): ?>
-    <a
-      class="hp-footer__instagram"
-      href="<?php echo esc_url($instagram_url); ?>"
-      target="<?php echo esc_attr($instagram_target); ?>"
-      aria-label="<?php echo esc_attr($instagram_label ?: __('Instagram', 'projecttheme')); ?>"
-      <?php if ($instagram_target === '_blank'): ?>rel="noopener noreferrer"<?php endif; ?>
-    >
-  <?php else: ?>
-    <span class="hp-footer__instagram" role="img" aria-label="<?php echo esc_attr__('Instagram', 'projecttheme'); ?>">
-  <?php endif; ?>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-        <circle cx="12" cy="12" r="4"></circle>
-        <circle class="hp-footer__instagram-dot" cx="17.5" cy="6.5" r="1"></circle>
-      </svg>
-  <?php if ($instagram_url): ?>
-    </a>
-  <?php else: ?>
-    </span>
-  <?php endif; ?>
+  <a
+    class="hp-footer__instagram"
+    href="<?php echo esc_url($instagram_url); ?>"
+    target="<?php echo esc_attr($instagram_target); ?>"
+    aria-label="<?php echo esc_attr($instagram_label ?: __('Instagram', 'projecttheme')); ?>"
+    <?php if ($instagram_target === '_blank'): ?>rel="noopener noreferrer"<?php endif; ?>
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+      <circle cx="12" cy="12" r="4"></circle>
+      <circle class="hp-footer__instagram-dot" cx="17.5" cy="6.5" r="1"></circle>
+    </svg>
+  </a>
 </div>
 
 <div class="hp-footer__legal">

@@ -36,7 +36,13 @@
   color: var(--theme-color-primary);
   display: inline-flex;
   height: 1.5rem;
+  transition: color 0.2s ease;
   width: 1.5rem;
+}
+
+.hp-footer__instagram:hover,
+.hp-footer__instagram:focus-visible {
+  color: var(--theme-color-accent-2);
 }
 
 .hp-footer__instagram svg {
