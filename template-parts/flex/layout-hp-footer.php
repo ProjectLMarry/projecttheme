@@ -1,8 +1,9 @@
 <?php
-$brand = get_sub_field('brand');
-$address = get_sub_field('address');
-$instagram = get_sub_field('instagram_link');
-$imprint = get_sub_field('imprint_link');
+$use_options = isset($args['source']) && $args['source'] === 'options';
+$brand = $use_options ? (get_field('brand', 'option') ?: 'TSV MATRIX') : get_sub_field('brand');
+$address = $use_options ? (get_field('address', 'option') ?: 'Tanz Haus Graz Lagergasse 57 8020 Graz') : get_sub_field('address');
+$instagram = $use_options ? get_field('instagram_link', 'option') : get_sub_field('instagram_link');
+$imprint = $use_options ? get_field('imprint_link', 'option') : get_sub_field('imprint_link');
 
 $instagram = is_array($instagram) ? $instagram : [];
 $imprint = is_array($imprint) ? $imprint : [];

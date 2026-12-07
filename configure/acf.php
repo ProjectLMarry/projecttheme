@@ -2,6 +2,18 @@
 
 // ACF functions here
 
+add_action('acf/init', function() {
+    if (function_exists('acf_add_options_page')) {
+        acf_add_options_page([
+            'page_title' => __('Footer Settings', 'projecttheme'),
+            'menu_title' => __('Footer', 'projecttheme'),
+            'menu_slug' => 'footer-settings',
+            'capability' => 'edit_posts',
+            'redirect' => false,
+        ]);
+    }
+});
+
 // ACF helper functions
 function section_open(array $opts = []) {
     $name      = $opts['name'] ?? '';
