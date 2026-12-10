@@ -45,14 +45,15 @@ $imprint_label = ($imprint['title'] ?? '') ?: __('Imprint', 'projecttheme');
 </div>
 
 <div class="hp-footer__legal">
-  <?php if ($imprint_url): ?>
-    <a
-      class="hp-footer__imprint"
-      href="<?php echo esc_url($imprint_url); ?>"
-      target="<?php echo esc_attr($imprint_target); ?>"
-      <?php if ($imprint_target === '_blank'): ?>rel="noopener noreferrer"<?php endif; ?>
-    ><?php echo esc_html($imprint_label); ?></a>
-  <?php else: ?>
-    <span class="hp-footer__imprint"><?php echo esc_html($imprint_label); ?></span>
-  <?php endif; ?>
+
+          <?php
+        wp_nav_menu(
+          array(
+            'theme_location' => 'menu-footer',
+            'menu_id'        => 'menu-footer',
+            'menu_class'     => 'footer-menu site-footer__menu',
+            'container_class' => 'footer-menu-container',
+          )
+        );
+        ?>
 </div>
